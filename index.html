@@ -29,6 +29,10 @@
       display: block;
     }
 
+    .hotspot {
+      cursor: pointer;
+    }
+
     .hotspot:focus-visible {
       outline: 3px solid #ff8500;
       outline-offset: 2px;
@@ -40,6 +44,39 @@
       width: 1px;
       height: 1px;
       scroll-margin-top: 12px;
+    }
+
+    .catalog-area {
+      box-sizing: border-box;
+      border: 2px solid transparent;
+      border-radius: 12px;
+      transition: border-color 160ms ease, background-color 160ms ease;
+    }
+
+    .catalog-area:hover {
+      border-color: rgba(255, 133, 0, 0.9);
+      background: rgba(255, 133, 0, 0.06);
+    }
+
+    .catalog-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      color: #00286a;
+      background: #ff8500;
+      border-radius: 999px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: min(0.9vw, 17px);
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 3px 9px rgba(0, 40, 106, 0.15);
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    .catalog-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 13px rgba(0, 40, 106, 0.22);
     }
   </style>
 </head>
@@ -69,7 +106,8 @@
     <a class="hotspot" href="https://www.youtube.com/playlist?list=PLRCSe4mWDI-BvIUgwN0AQlmS9OgV1dKQV" target="_blank" rel="noopener noreferrer" aria-label="Ver la playlist de capacitaciones en inteligencia artificial" style="left: 29.508%; top: 6.630%; width: 11.354%; height: 0.621%;"></a>
 
     <a class="hotspot" href="https://rise.articulate.com/share/LAmfFtvAHb_wKiyEuGXAJFqLRK8QXqKh" target="_blank" rel="noopener noreferrer" aria-label="Abrir el curso en línea de Academia Trust" style="left: 41.146%; top: 43.955%; width: 20.833%; height: 1.195%;"></a>
-    <a class="hotspot" href="https://nuevo.sit.trustfortheamericas.org/es/oferta-academiaT" target="_blank" rel="noopener noreferrer" aria-label="Ver el catálogo completo de Academia Trust" style="left: 62.760%; top: 41.154%; width: 20.833%; height: 5.018%;"></a>
+    <a class="hotspot catalog-area" href="https://nuevo.sit.trustfortheamericas.org/es/oferta-academiaT" target="_blank" rel="noopener noreferrer" aria-label="Ver el catálogo completo de Academia Trust" style="left: 62.760%; top: 41.154%; width: 20.833%; height: 5.018%;"></a>
+    <a class="hotspot catalog-cta" href="https://nuevo.sit.trustfortheamericas.org/es/oferta-academiaT" target="_blank" rel="noopener noreferrer" aria-label="Ver el catálogo completo de Academia Trust" style="left: 62.760%; top: 46.708%; width: 14.583%; height: 0.573%;">Ver catálogo completo →</a>
 
     <a class="hotspot" href="mailto:lserrano@trust-oea.org" aria-label="Agendar una conversación por correo" style="left: 15.729%; top: 95.799%; width: 14.844%; height: 0.597%;"></a>
   </main>
